@@ -1186,45 +1186,49 @@ body::after {
 }
 
 .modal-bank-mini {
-  margin-top: 14px;
-  padding: 12px;
-  border-radius: 12px;
-  background: rgba(7, 11, 20, 0.85);
-  border: 1px dashed rgba(56, 189, 248, 0.35);
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(7, 11, 20, 0.88);
+  border: 1px dashed rgba(56, 189, 248, 0.4);
   display: flex;
+  flex-direction: column;
   align-items: center;
+  text-align: center;
   gap: 12px;
 }
 
 .modal-bank-thumb {
-  width: 68px;
+  width: 210px;
+  max-width: 100%;
   height: auto;
-  border-radius: 8px;
-  flex-shrink: 0;
+  border-radius: 12px;
+  display: block;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
 }
 
 .modal-bank-text {
-  font-size: 0.79rem;
+  font-size: 0.84rem;
   color: #cbd5e1;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .modal-bank-text strong {
   display: block;
   color: #7dd3fc;
-  margin-bottom: 2px;
+  margin-bottom: 3px;
 }
 
 .modal-bank-text code {
   color: #34d399;
   font-weight: 800;
-  font-size: 0.86rem;
+  font-size: 0.92rem;
 }
 
 .btn-copy-mini {
-  margin-top: 6px;
-  padding: 4px 10px;
-  font-size: 0.75rem;
+  margin-top: 8px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
 }
 
 /* FAQ Accordion */
