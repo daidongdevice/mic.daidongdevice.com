@@ -1026,6 +1026,207 @@ body::after {
   color: var(--text-muted);
 }
 
+/* Payment & VietQR Section */
+.payment-section {
+  margin-bottom: 72px;
+}
+
+.payment-card {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 28px;
+  align-items: center;
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(13, 19, 34, 0.96));
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-card);
+}
+
+.payment-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.payment-bank-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 18px;
+}
+
+.payment-detail-list {
+  border-top: 1px solid var(--border-glass);
+  margin-bottom: 18px;
+}
+
+.payment-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.16);
+  flex-wrap: wrap;
+}
+
+.payment-label {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.payment-val {
+  font-size: 0.94rem;
+  color: #f8fafc;
+  text-align: right;
+}
+
+.payment-acc-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.payment-acc-num {
+  font-size: 1.28rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: var(--accent-cyan-light);
+}
+
+.btn-copy-stk {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: rgba(0, 120, 212, 0.18);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  color: #bae6fd;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-copy-stk:hover {
+  background: rgba(0, 120, 212, 0.35);
+  color: #fff;
+}
+
+.btn-copy-stk.copied {
+  background: rgba(16, 185, 129, 0.22);
+  border-color: rgba(16, 185, 129, 0.55);
+  color: #34d399;
+}
+
+.payment-note-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 15px;
+  border-radius: var(--radius-sm);
+  background: rgba(245, 158, 11, 0.09);
+  border: 1px solid rgba(245, 158, 11, 0.28);
+  color: #fde68a;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.payment-note-box i {
+  color: var(--accent-amber);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.payment-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.payment-qr-col {
+  display: flex;
+  justify-content: center;
+}
+
+.payment-qr-frame {
+  background: #0b1120;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  text-align: center;
+  max-width: 310px;
+  width: 100%;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+}
+
+.payment-qr-img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto 12px;
+}
+
+.payment-qr-caption {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  line-height: 1.45;
+}
+
+.payment-qr-caption strong {
+  color: #fff;
+}
+
+.modal-bank-mini {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(7, 11, 20, 0.85);
+  border: 1px dashed rgba(56, 189, 248, 0.35);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.modal-bank-thumb {
+  width: 68px;
+  height: auto;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.modal-bank-text {
+  font-size: 0.79rem;
+  color: #cbd5e1;
+  line-height: 1.45;
+}
+
+.modal-bank-text strong {
+  display: block;
+  color: #7dd3fc;
+  margin-bottom: 2px;
+}
+
+.modal-bank-text code {
+  color: #34d399;
+  font-weight: 800;
+  font-size: 0.86rem;
+}
+
+.btn-copy-mini {
+  margin-top: 6px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+}
+
 /* FAQ Accordion */
 .faq-section {
   margin-bottom: 72px;
@@ -1285,7 +1486,8 @@ body::after {
   .stat-item:nth-last-child(-n+2) {
     border-bottom: none;
   }
-  .calc-grid {
+  .calc-grid,
+  .payment-card {
     grid-template-columns: 1fr;
   }
   .footer-grid {
@@ -1313,7 +1515,8 @@ body::after {
   .stat-item:last-child {
     border-bottom: none;
   }
-  .calc-section {
+  .calc-section,
+  .payment-card {
     padding: 22px 16px;
   }
   .seat-input-row {

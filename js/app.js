@@ -404,5 +404,46 @@ Gửi từ trang mic.daidongdevice.com, nhờ DaiDongShop kiểm tra giá nhà p
   alert("Cảm ơn bạn! Hệ thống đang mở Zalo DaiDongShop để gửi yêu cầu báo giá VNĐ ngay.");
 }
 
+function copyBankAccount(btnEl) {
+  const accountNo = (M365_CONFIG.banking && M365_CONFIG.banking.accountNo) || "838556868";
+  const targetBtn = btnEl || document.getElementById("copyStkBtn");
+
+  const markCopied = () => {
+    if (!targetBtn) return;
+    const span = targetBtn.querySelector("span");
+    const origText = span ? span.innerText : "";
+    targetBtn.classList.add("copied");
+    if (span) span.innerText = "Đã sao chép STK!";
+    setTimeout(() => {
+      targetBtn.classList.remove("copied");
+      if (span && origText) span.innerText = origText;
+    }, 2000);
+  };
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(accountNo).then(markCopied).catch(() => {
+      fallbackCopyText(accountNo, markCopied);
+    });
+  } else {
+    fallbackCopyText(accountNo, markCopied);
+  }
+}
+
+function fallbackCopyText(text, onDone) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.style.position = "fixed";
+  ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  try {
+    document.execCommand("copy");
+    if (onDone) onDone();
+  } finally {
+    document.body.removeChild(ta);
+  }
+}
+
 window.openOrderModal = openOrderModal;
 window.openQuickZalo = openQuickZalo;
+window.copyBankAccount = copyBankAccount;

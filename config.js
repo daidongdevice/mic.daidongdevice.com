@@ -20,6 +20,15 @@ const M365_CONFIG = {
   supportHours: "24/7/365 (Phản hồi trong 1-3 phút / Hỗ trợ kỹ thuật Tenant)",
   address: "TP. Hồ Chí Minh, Hà Nội & Triển khai toàn quốc",
 
+  // Thông tin thanh toán tài khoản công ty (MB Bank - VietQR)
+  banking: {
+    bankId: "MB",
+    bankName: "MB Bank (Ngân hàng TMCP Quân Đội)",
+    accountNo: "838556868",
+    accountName: "CONG TY TNHH DAIDONG",
+    qrImage: "./images/qr_mbbank.jpg"
+  },
+
   // Tham chiếu nguồn bảng giá
   pricingMeta: {
     updatedDate: "15/12/2026",

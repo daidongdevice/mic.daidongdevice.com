@@ -49,6 +49,7 @@
           <li><a href="#comparison">Có / Không Teams</a></li>
           <li><a href="#quote-builder">Dự Toán Chi Phí</a></li>
           <li><a href="#workflow">Quy Trình</a></li>
+          <li><a href="#payment">Thanh Toán</a></li>
           <li><a href="#faq">Hỏi Đáp</a></li>
         </ul>
       </nav>
@@ -321,6 +322,71 @@
     </div>
   </section>
 
+  <!-- Payment & Bank Transfer Section -->
+  <section id="payment" class="container payment-section">
+    <div class="section-header">
+      <h2><i class="fa-solid fa-qrcode" style="color: #22d3ee;"></i> Thông Tin Thanh Toán Tài Khoản Công Ty</h2>
+      <p>Chỉ chuyển khoản sau khi nhận và xác nhận báo giá VNĐ chính thức từ DaiDongShop — Hỗ trợ xuất hóa đơn GTGT (VAT)</p>
+    </div>
+
+    <div class="payment-card">
+      <div class="payment-info-col">
+        <div class="payment-badge-row">
+          <span class="card-cat-pill"><i class="fa-solid fa-building-columns"></i> Tài khoản doanh nghiệp</span>
+          <span class="card-vnd-pill">VietQR • Napas 24/7</span>
+        </div>
+
+        <h3 class="payment-bank-title" id="payBankName">MB Bank (Ngân hàng TMCP Quân Đội)</h3>
+
+        <div class="payment-detail-list">
+          <div class="payment-detail-row">
+            <span class="payment-label">Chủ tài khoản</span>
+            <strong class="payment-val" id="payAccountName">CONG TY TNHH DAIDONG</strong>
+          </div>
+          <div class="payment-detail-row">
+            <span class="payment-label">Số tài khoản</span>
+            <div class="payment-acc-wrap">
+              <strong class="payment-acc-num" id="payAccountNo">838556868</strong>
+              <button type="button" class="btn-copy-stk" id="copyStkBtn" onclick="copyBankAccount()">
+                <i class="fa-regular fa-copy"></i> <span>Sao chép STK</span>
+              </button>
+            </div>
+          </div>
+          <div class="payment-detail-row">
+            <span class="payment-label">Nội dung chuyển khoản</span>
+            <span class="payment-val">Tên công ty / MST + SĐT (theo báo giá VNĐ)</span>
+          </div>
+        </div>
+
+        <div class="payment-note-box">
+          <i class="fa-solid fa-circle-info"></i>
+          <div>
+            <strong>Lưu ý thanh toán:</strong> Vui lòng liên hệ nhận <strong>báo giá VNĐ chính thức</strong> trước khi chuyển khoản. Sau khi chuyển khoản thành công, vui lòng gửi ảnh ủy nhiệm chi qua Zalo để kỹ thuật kích hoạt bản quyền &amp; kế toán xuất hóa đơn VAT.
+          </div>
+        </div>
+
+        <div class="payment-actions">
+          <a href="https://zalo.me/0818757306" target="_blank" class="btn-primary nav-zalo-link">
+            <i class="fa-solid fa-comment-dots"></i> Gửi Ủy Nhiệm Chi Qua Zalo
+          </a>
+          <a href="#quote-builder" class="btn-secondary">
+            <i class="fa-solid fa-file-signature"></i> Nhận Báo Giá VNĐ Trước
+          </a>
+        </div>
+      </div>
+
+      <div class="payment-qr-col">
+        <div class="payment-qr-frame">
+          <img src="./images/qr_mbbank.jpg" alt="QR Chuyển khoản MB Bank - CONG TY TNHH DAIDONG - 838556868" id="payQrImg" class="payment-qr-img" loading="lazy">
+          <div class="payment-qr-caption">
+            <strong>CONG TY TNHH DAIDONG</strong><br>
+            <span>MB Bank • STK: 838556868</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ Section -->
   <section id="faq" class="container faq-section">
     <div class="section-header">
@@ -409,6 +475,7 @@
           <p><i class="fa-solid fa-phone"></i> Hotline/Zalo: <a href="tel:0818757306" id="footerHotlineLink" style="color: #fff; text-decoration: none; margin-left: 4px; font-weight: 700;">0818 757 306</a></p>
           <p><i class="fa-solid fa-clock"></i> Thời gian hỗ trợ: 24/7/365 (Phản hồi 1-3 phút)</p>
           <p><i class="fa-solid fa-file-invoice"></i> Chứng từ: Hợp đồng pháp lý &amp; Hóa đơn VAT VNĐ</p>
+          <p><i class="fa-solid fa-building-columns"></i> Thanh toán: MB Bank - STK <strong style="color: #fff;">838556868</strong> (CONG TY TNHH DAIDONG)</p>
           <p><i class="fa-solid fa-location-dot"></i> Triển khai: TP.HCM, Hà Nội &amp; Toàn quốc</p>
         </div>
       </div>
@@ -462,6 +529,17 @@
         <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 10px;">
           <i class="fa-solid fa-paper-plane"></i> Gửi Yêu Cầu Báo Giá Qua Zalo (0818 757 306)
         </button>
+
+        <div class="modal-bank-mini">
+          <img src="./images/qr_mbbank.jpg" alt="QR MB Bank CONG TY TNHH DAIDONG" class="modal-bank-thumb">
+          <div class="modal-bank-text">
+            <strong>TK Thanh Toán (sau khi chốt báo giá VNĐ):</strong>
+            <div>MB Bank • STK: <code>838556868</code> • <span>CONG TY TNHH DAIDONG</span></div>
+            <button type="button" class="btn-copy-stk btn-copy-mini" onclick="copyBankAccount(this)">
+              <i class="fa-regular fa-copy"></i> <span>Sao chép STK 838556868</span>
+            </button>
+          </div>
+        </div>
       </form>
     </div>
   </div>
