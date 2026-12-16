@@ -1,40 +1,42 @@
 // ========================================================
-// CẤU HÌNH THÔNG TIN LIÊN HỆ & BẢNG GIÁ MICROSOFT 365 VIỆT NAM
+// CẤU HÌNH THÔNG TIN PHÁP NHÂN & BẢNG GIÁ THAM KHẢO MICROSOFT 365 VN
 // Domain: mic.daidongdevice.com
 // Cập nhật dữ liệu tham khảo: 15/12/2026
 // ========================================================
 
 const M365_CONFIG = {
   brandName: "DaiDongShop",
-  brandTag: "MICROSOFT 365 VN",
+  brandTag: "THAM KHẢO M365 VN",
   domain: "mic.daidongdevice.com",
-  brandTitle: "Giải Pháp Microsoft 365 & Copilot Bản Quyền Doanh Nghiệp",
-  brandSubtitle: "Tư Vấn • Cấp Phép Bản Quyền • Triển Khai Hệ Thống Microsoft 365 Tại Việt Nam",
-  slogan: "Business (Có & Không Teams) • Enterprise E1/E3/E5/E7 • Defender & Copilot AI • Xuất Hóa Đơn VAT",
+  brandTitle: "Thông Tin Bảng Giá Tham Khảo Microsoft 365 Tại Việt Nam",
+  brandSubtitle: "CÔNG TY TNHH DAIDONG • MST: 3703044856 • mic.daidongdevice.com",
+  slogan: "Tham khảo bảng giá Business (Có & Không Teams) • Enterprise E1–E7 • Add-on Defender & Copilot",
+
+  // Thông tin pháp nhân đầy đủ theo quy định TMĐT
+  legalEntity: {
+    companyName: "CÔNG TY TNHH DAIDONG",
+    taxCode: "3703044856",
+    address: "201 Đường Hai Tháng Chín, Khu phố 3, Phường Bến Cát, TP Hồ Chí Minh, Việt Nam",
+    email: "daidongdevice@gmail.com",
+    hotline: "0818 757 306",
+    commerceStatus: "Website giới thiệu thông tin tham khảo & tiếp nhận tư vấn (chưa nhận đặt hàng/thanh toán trực tuyến)"
+  },
 
   // Thông tin liên hệ
   hotline: "0818 757 306",
   hotlineDisplay: "0818 757 306",
+  email: "daidongdevice@gmail.com",
   zaloPhone: "0818 757 306",
   zaloUrl: "https://zalo.me/0818757306",
-  supportHours: "24/7/365 (Phản hồi trong 1-3 phút / Hỗ trợ kỹ thuật Tenant)",
-  address: "TP. Hồ Chí Minh, Hà Nội & Triển khai toàn quốc",
-
-  // Thông tin thanh toán tài khoản công ty (MB Bank - VietQR)
-  banking: {
-    bankId: "MB",
-    bankName: "MB Bank (Ngân hàng TMCP Quân Đội)",
-    accountNo: "838556868",
-    accountName: "CONG TY TNHH DAIDONG",
-    qrImage: "./images/qr_mbbank.jpg"
-  },
+  supportHours: "Giờ hành chính (Thứ 2 – Thứ 6: 08:00 – 17:30; Thứ 7: 08:00 – 12:00). Ngoài giờ tiếp nhận qua Zalo/Email và phản hồi theo điều kiện SLA hợp đồng.",
+  address: "201 Đường Hai Tháng Chín, Khu phố 3, Phường Bến Cát, TP Hồ Chí Minh, Việt Nam",
 
   // Tham chiếu nguồn bảng giá
   pricingMeta: {
     updatedDate: "15/12/2026",
     sourceUrl: "https://www.microsoft.com/vi-vn/microsoft-365/business/with-teams-plans-and-pricing",
     currencyNote: "Giá niêm yết tham khảo USD/người dùng/tháng, thanh toán theo năm, chưa gồm thuế.",
-    vndPolicyNote: "Liên hệ báo giá — Chưa đăng giá VNĐ cố định trước khi nhà phân phối xác nhận tỷ giá & margin."
+    vndPolicyNote: "Liên hệ báo giá — Chưa đăng giá VNĐ cố định và chưa nhận thanh toán trực tuyến trước khi hoàn tất xác nhận đối tác & nhà phân phối."
   },
 
   // Danh mục gói Microsoft 365 theo đúng cấu trúc bảng giá 15/12/2026
@@ -62,7 +64,7 @@ const M365_CONFIG = {
     { id: "none", name: "Không kèm Add-on bổ sung", usdMonthly: 0 },
     { id: "addon-defender-business", name: "Microsoft Defender for Business (2,40 USD/user/tháng)", usdMonthly: 2.40 },
     { id: "addon-teams-phone", name: "Teams Phone Standard (10,00 USD/user/tháng)", usdMonthly: 10.00 },
-    { id: "addon-copilot-business", name: "Copilot Business add-on (21,00 USD/user/tháng — Liên hệ ưu đãi)", usdMonthly: 21.00 },
+    { id: "addon-copilot-business", name: "Copilot Business add-on (21,00 USD/user/tháng — Cần xác nhận ưu đãi)", usdMonthly: 21.00 },
     { id: "addon-copilot-enterprise", name: "Microsoft 365 Copilot Enterprise (30,00 USD/user/tháng)", usdMonthly: 30.00 }
   ]
 };

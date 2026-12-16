@@ -23,7 +23,7 @@ const M365_SERVICES = [
       { label: "Ứng dụng Office", val: "Word, Excel, PowerPoint (Web & Mobile)" },
       { label: "Email & Lưu trữ", val: "Exchange 50 GB + OneDrive 1 TB" },
       { label: "Họp trực tuyến", val: "Microsoft Teams (tối đa 300 người)" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Giá niêm yết Việt Nam 3,50 USD (tiết kiệm 50% so với mức toàn cầu 7,00 USD)",
@@ -49,11 +49,11 @@ const M365_SERVICES = [
       { label: "Ứng dụng Office", val: "Desktop (PC/Mac) + Web + Mobile" },
       { label: "Số thiết bị / user", val: "5 PC/Mac + 5 Tablet + 5 Phone" },
       { label: "Email & Lưu trữ", val: "Exchange 50 GB + OneDrive 1 TB" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Giá niêm yết Việt Nam 11,20 USD (tối ưu hơn mức 14,00 USD toàn cầu)",
-      "Cài đặt đầy đủ Word, Excel, PowerPoint, Outlook bản Desktop chính hãng",
+      "Cài đặt đầy đủ Word, Excel, PowerPoint, Outlook phiên bản Desktop",
       "Bao gồm Microsoft Teams tổ chức hội thảo Webinar & ghi hình cuộc họp",
       "Công cụ thiết kế & chỉnh sửa video doanh nghiệp Microsoft Loop, Clipchamp"
     ]
@@ -75,7 +75,7 @@ const M365_SERVICES = [
       { label: "Office & Teams", val: "Đầy đủ Desktop, Web, Mobile + Teams" },
       { label: "Bảo mật nâng cao", val: "Microsoft Defender for Business" },
       { label: "Quản trị MDM", val: "Microsoft Intune & Entra ID P1" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Chống ransomware, phishing, tệp đính kèm độc hại thời gian thực",
@@ -101,7 +101,7 @@ const M365_SERVICES = [
       { label: "Ứng dụng", val: "Office Desktop + Teams + Copilot AI" },
       { label: "Email & Cloud", val: "Exchange 50 GB + OneDrive 1 TB" },
       { label: "AI hỗ trợ", val: "Tóm tắt họp Teams, phân tích Excel, soạn thảo" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Tự động ghi chú, tóm tắt biên bản và giao việc sau cuộc họp Microsoft Teams",
@@ -127,7 +127,7 @@ const M365_SERVICES = [
       { label: "Bảo mật & MDM", val: "Defender for Business + Intune + Entra ID P1" },
       { label: "Trí tuệ nhân tạo", val: "Microsoft 365 Copilot tích hợp toàn bộ" },
       { label: "Giới hạn user", val: "Tối đa 300 người dùng" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Kết hợp năng suất AI vượt trội và lớp khiên bảo mật dữ liệu doanh nghiệp",
@@ -153,13 +153,13 @@ const M365_SERVICES = [
       { label: "Ứng dụng Desktop", val: "Word, Excel, PowerPoint, Outlook, Access" },
       { label: "Lưu trữ Cloud", val: "1 TB OneDrive for Business / user" },
       { label: "Email Exchange / Teams", val: "Không bao gồm (chỉ app Office)" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Cài đặt tối đa 5 PC/Mac, 5 máy tính bảng và 5 điện thoại cho mỗi người dùng",
       "Luôn cập nhật phiên bản Office mới nhất thay thế gói mua đứt cũ",
       "Lý tưởng cho doanh nghiệp đã có hệ thống Email/Chat riêng nhưng cần Office bản quyền",
-      "Xuất hóa đơn VAT và chứng nhận bản quyền hợp pháp khi kiểm tra phần mềm"
+      "Báo giá VNĐ, hợp đồng và chứng từ áp dụng theo xác nhận kênh phân phối"
     ]
   },
 
@@ -183,7 +183,7 @@ const M365_SERVICES = [
       { label: "Ứng dụng Office", val: "Word, Excel, PowerPoint (Web & Mobile)" },
       { label: "Email & Cloud", val: "Exchange 50 GB + OneDrive 1 TB" },
       { label: "Microsoft Teams", val: "Không bao gồm (có thể mua rời nếu cần)" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Tiết kiệm chi phí bản quyền khi công ty đã dùng Zoom, Google Meet hoặc Zalo",
@@ -209,7 +209,7 @@ const M365_SERVICES = [
       { label: "Ứng dụng Office", val: "Desktop (PC/Mac) + Web + Mobile" },
       { label: "Email & Cloud", val: "Exchange 50 GB + OneDrive 1 TB" },
       { label: "Microsoft Teams", val: "Không bao gồm" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Mức giá tham chiếu chỉ 8,63 USD/user/tháng so với 11,20 USD của bản có Teams",
@@ -235,7 +235,7 @@ const M365_SERVICES = [
       { label: "Office & Email", val: "Office Desktop + Exchange 50 GB + 1 TB" },
       { label: "Bảo mật & MDM", val: "Defender for Business + Intune + Entra P1" },
       { label: "Microsoft Teams", val: "Không bao gồm" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Giảm hơn 3,20 USD/user/tháng so với Business Premium bản có Teams",
@@ -265,7 +265,7 @@ const M365_SERVICES = [
       { label: "Số thiết bị", val: "Tối đa 5 thiết bị / người dùng" },
       { label: "Công nghệ", val: "EDR, Threat & Vulnerability Management" },
       { label: "Tích hợp", val: "Bổ sung cho Basic / Standard hoặc dùng độc lập" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Giá niêm yết Việt Nam 2,40 USD (thấp hơn mức 3,00 USD toàn cầu)",
@@ -291,7 +291,7 @@ const M365_SERVICES = [
       { label: "Tính năng cốt lõi", val: "Cloud PBX, Call Queues, Auto Attendant" },
       { label: "Kết nối ngoài", val: "Hỗ trợ Direct Routing / SIP Trunk VN" },
       { label: "Yêu cầu nền", val: "Gói có Microsoft Teams hoặc Teams Enterprise" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Nghe gọi trực tiếp qua ứng dụng Teams trên PC, di động hoặc điện thoại bàn IP",
@@ -317,7 +317,7 @@ const M365_SERVICES = [
       { label: "Giá niêm yết", val: "21,00 USD/user/tháng (Chưa thuế)" },
       { label: "Chương trình ưu đãi", val: "Liên hệ xác nhận áp dụng từ NPP VN" },
       { label: "Điều kiện gắn kèm", val: "Business Basic / Standard / Premium" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Cài đặt trực tiếp vào tài khoản Business đang sử dụng trên Tenant hiện tại",
@@ -343,7 +343,7 @@ const M365_SERVICES = [
       { label: "Yêu cầu gói nền", val: "Office 365 E3/E5 hoặc Microsoft 365 E3/E5" },
       { label: "Tích hợp dữ liệu", val: "Microsoft Graph (SharePoint, Teams, Mail)" },
       { label: "Tuân thủ & Bảo mật", val: "Enterprise Data Protection & Audit Log" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Truy vấn tri thức nội bộ doanh nghiệp an toàn dựa trên phân quyền hiện hữu",
@@ -373,7 +373,7 @@ const M365_SERVICES = [
       { label: "Quy mô user", val: "Không giới hạn (trên 300+ nhân sự)" },
       { label: "Ứng dụng Office", val: "Phiên bản Web & Mobile (không Desktop)" },
       { label: "Email & Lưu trữ", val: "Exchange 50 GB + OneDrive 1 TB+" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Phù hợp tập đoàn, chuỗi bán lẻ hoặc nhân sự tuyến đầu dùng Web/Mobile",
@@ -399,7 +399,7 @@ const M365_SERVICES = [
       { label: "Ứng dụng Office", val: "Microsoft 365 Apps for Enterprise (Desktop)" },
       { label: "Email & Cloud", val: "Exchange 100 GB + OneDrive mở rộng" },
       { label: "Tuân thủ", val: "DLP, Litigation Hold, eDiscovery" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Hộp thư lớn 100 GB kèm tính năng tự động mở rộng dung lượng lưu trữ (Archiving)",
@@ -425,7 +425,7 @@ const M365_SERVICES = [
       { label: "Office & Email", val: "Apps for Enterprise + Exchange 100 GB" },
       { label: "Phân tích BI", val: "Bao gồm sẵn Power BI Pro" },
       { label: "Bảo mật Email", val: "Defender for Office 365 Plan 2 + Customer Lockbox" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Bao gồm Power BI Pro giúp xây dựng Dashboard phân tích quản trị toàn công ty",
@@ -451,7 +451,7 @@ const M365_SERVICES = [
       { label: "Năng suất", val: "Apps for Enterprise + Exchange 100 GB" },
       { label: "Hệ điều hành", val: "Windows 11 Enterprise E3" },
       { label: "Bảo mật & MDM", val: "Intune Plan 1 + Entra ID P1 + Defender P1" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Bộ chuẩn mực cho doanh nghiệp từ 300 nhân sự đến tập đoàn đa chi nhánh",
@@ -477,7 +477,7 @@ const M365_SERVICES = [
       { label: "Bảo mật XDR", val: "Defender Suite (Endpoint P2, O365 P2, Identity)" },
       { label: "Danh tính & MDM", val: "Entra ID P2 + Intune + Defender for Cloud Apps" },
       { label: "BI & Thoại", val: "Power BI Pro + Teams Phone System" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Kiến trúc bảo mật Zero Trust toàn diện từ Danh tính, Thiết bị, Email đến Cloud Apps",
@@ -503,7 +503,7 @@ const M365_SERVICES = [
       { label: "Quy mô áp dụng", val: "Tập đoàn & Doanh nghiệp quy mô lớn" },
       { label: "Bộ tính năng", val: "Toàn bộ nền tảng M365 Enterprise thế hệ mới" },
       { label: "AI & Bảo mật", val: "Tích hợp AI, Quản trị & Bảo mật toàn diện" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Cấp độ cấp phép toàn diện nhất trong hệ sinh thái Microsoft 365 Enterprise",
@@ -529,7 +529,7 @@ const M365_SERVICES = [
       { label: "Họp trực tuyến", val: "Họp 1.000 người + View-only 10.000 người" },
       { label: "Ghi hình & Lưu trữ", val: "Ghi âm/hình cuộc họp, phòng Breakout" },
       { label: "Khả năng kết hợp", val: "Ghép cùng Office 365 / M365 Enterprise" },
-      { label: "Báo giá VNĐ", val: "Liên hệ báo giá (Xuất VAT)" }
+      { label: "Báo giá VNĐ", val: "Liên hệ tư vấn & báo giá" }
     ],
     features: [
       "Triển khai Microsoft Teams chuẩn Enterprise cho tổ chức trên 300 người dùng",
@@ -591,7 +591,7 @@ const M365_SERVICES = [
       "Đầy đủ các SKU bản quyền chuyên ngành cho phòng Kỹ thuật, PMO, Tài chính & Sales",
       "Mua bổ sung trực tiếp vào Tenant Microsoft 365 doanh nghiệp đang vận hành",
       "Cam kết báo giá VNĐ minh bạch sau khi xác nhận chính xác từ nhà phân phối",
-      "Cung cấp hợp đồng, chứng nhận bản quyền và hóa đơn VAT doanh nghiệp 100%"
+      "Tư vấn phương án cấp phép, hợp đồng và chứng từ theo quy định khi triển khai chính thức"
     ]
   }
 ];

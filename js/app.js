@@ -370,7 +370,7 @@ function openQuickZalo(productId) {
   if (!prod) return;
 
   const usdRef = prod.usdMonthly !== null ? ` (niêm yết tham khảo ${formatUsd(prod.usdMonthly)}/user/tháng)` : "";
-  const msg = `Chào DaiDongShop, mình cần nhận BÁO GIÁ VNĐ chính thức (xuất VAT) cho gói ${prod.name}${usdRef} từ trang mic.daidongdevice.com. Nhờ tư vấn giúp mình nhé!`;
+  const msg = `Chào CÔNG TY TNHH DAIDONG, mình cần tư vấn & nhận báo giá VNĐ tham khảo cho gói ${prod.name}${usdRef} từ trang mic.daidongdevice.com. Nhờ hỗ trợ giúp mình nhé!`;
   window.open(`${M365_CONFIG.zaloUrl}?text=${encodeURIComponent(msg)}`, "_blank");
 }
 
@@ -379,29 +379,35 @@ function submitOrder() {
   const phone = document.getElementById("modalCustPhone").value.trim();
   const email = document.getElementById("modalCustEmail").value.trim();
   const note = document.getElementById("modalCustNote").value.trim();
+  const consent = document.getElementById("modalConsent");
 
   if (!fullName || !phone) {
     alert("Vui lòng điền họ tên / tên doanh nghiệp và số điện thoại Zalo liên hệ!");
     return;
   }
 
+  if (consent && !consent.checked) {
+    alert("Vui lòng xác nhận đồng ý Chính sách bảo mật dữ liệu cá nhân & Điều khoản sử dụng!");
+    return;
+  }
+
   const prodName = document.getElementById("modalProdName").value;
   const prodScale = document.getElementById("modalProdScale").value;
 
-  const message = `KÍNH GỬI DAIDONGSHOP - YÊU CẦU BÁO GIÁ MICROSOFT 365 (VNĐ)
+  const message = `KÍNH GỬI CÔNG TY TNHH DAIDONG - YÊU CẦU TƯ VẤN MICROSOFT 365
 -------------------------------------
 • Khách hàng / DN: ${fullName}
 • Số điện thoại: ${phone}
 • Email / Tên miền: ${email || "Không có"}
 • Gói Microsoft 365: ${prodName}
 • Quy mô / Tham khảo: ${prodScale}
-• Ghi chú thêm: ${note || "Cần báo giá VNĐ chính xác & hóa đơn VAT"}
+• Ghi chú thêm: ${note || "Cần tư vấn & kiểm tra báo giá VNĐ từ nhà phân phối"}
 -------------------------------------
-Gửi từ trang mic.daidongdevice.com, nhờ DaiDongShop kiểm tra giá nhà phân phối và gửi báo giá VNĐ giúp mình!`;
+Gửi từ trang mic.daidongdevice.com, nhờ hỗ trợ tư vấn và kiểm tra báo giá giúp mình!`;
 
   window.open(`${M365_CONFIG.zaloUrl}?text=${encodeURIComponent(message)}`, "_blank");
   document.getElementById("orderModal").classList.remove("active");
-  alert("Cảm ơn bạn! Hệ thống đang mở Zalo DaiDongShop để gửi yêu cầu báo giá VNĐ ngay.");
+  alert("Cảm ơn bạn! Hệ thống đang mở Zalo để gửi yêu cầu tư vấn.");
 }
 
 function copyBankAccount(btnEl) {
