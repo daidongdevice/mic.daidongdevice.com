@@ -17,7 +17,7 @@ const M365_CONFIG = {
     companyName: "CÔNG TY TNHH DAIDONG",
     taxCode: "3703044856",
     address: "201 Đường Hai Tháng Chín, Khu phố 3, Phường Bến Cát, TP Hồ Chí Minh, Việt Nam",
-    email: "daidongdevice@gmail.com",
+    email: "support@daidongdevice.com",
     hotline: "0818 757 306",
     commerceStatus: "Website giới thiệu thông tin tham khảo & tiếp nhận tư vấn (chưa nhận đặt hàng/thanh toán trực tuyến)"
   },
@@ -25,7 +25,7 @@ const M365_CONFIG = {
   // Thông tin liên hệ
   hotline: "0818 757 306",
   hotlineDisplay: "0818 757 306",
-  email: "daidongdevice@gmail.com",
+  email: "support@daidongdevice.com",
   zaloPhone: "0818 757 306",
   zaloUrl: "https://zalo.me/0818757306",
   supportHours: "Giờ hành chính (Thứ 2 – Thứ 6: 08:00 – 17:30; Thứ 7: 08:00 – 12:00). Ngoài giờ tiếp nhận qua Zalo/Email và phản hồi theo điều kiện SLA hợp đồng.",
