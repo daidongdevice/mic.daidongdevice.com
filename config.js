@@ -30,6 +30,8 @@ const M365_CONFIG = {
   email: "support@daidongdevice.com",
   zaloPhone: "0818 757 306",
   zaloUrl: "https://zalo.me/0818757306",
+  messengerUrl: "https://m.me/111950695114048",
+  facebookPageUrl: "https://www.facebook.com/profile.php?id=100089377742658",
   supportHours: "Giờ hành chính (Thứ 2 – Thứ 6: 08:00 – 17:30; Thứ 7: 08:00 – 12:00). Ngoài giờ tiếp nhận qua Zalo/Email và phản hồi theo điều kiện SLA hợp đồng.",
   address: "201 Đường Hai Tháng Chín, Khu phố 3, Phường Bến Cát, TP Hồ Chí Minh, Việt Nam",
 

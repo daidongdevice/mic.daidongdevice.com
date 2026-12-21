@@ -49,6 +49,17 @@ function initNavbar() {
     fabZaloBtn.href = M365_CONFIG.zaloUrl;
   }
 
+  const fabMessengerBtn = document.getElementById("fabMessengerBtn");
+  if (fabMessengerBtn && M365_CONFIG.messengerUrl) {
+    fabMessengerBtn.href = M365_CONFIG.messengerUrl;
+  }
+
+  document.querySelectorAll(".nav-messenger-link").forEach(link => {
+    if (M365_CONFIG.messengerUrl) {
+      link.href = M365_CONFIG.messengerUrl;
+    }
+  });
+
   const footerHotlineLink = document.getElementById("footerHotlineLink");
   if (footerHotlineLink && cleanPhone) {
     footerHotlineLink.href = `tel:${cleanPhone}`;

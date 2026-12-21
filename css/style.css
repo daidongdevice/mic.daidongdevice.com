@@ -1606,6 +1606,10 @@ body::after {
   transform: scale(1.08);
 }
 
+.fab-messenger {
+  background: linear-gradient(135deg, #0084ff 0%, #a033ff 55%, #ff5280 100%);
+}
+
 .fab-zalo {
   background: linear-gradient(135deg, #0068ff, #00a8ff);
 }
