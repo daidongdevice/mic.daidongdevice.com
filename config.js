@@ -10,7 +10,7 @@ const M365_CONFIG = {
   domain: "mic.daidongdevice.com",
   brandTitle: "Thông Tin Bảng Giá Tham Khảo Microsoft 365 Tại Việt Nam",
   brandSubtitle: "CÔNG TY TNHH DAIDONG • MST: 3703044856 • Partner ID (CSP): 7218930",
-  slogan: "Business (Có & Không Teams) • Add-on Copilot / Defender / Agent 365 • Enterprise E1–E7 • Frontline F1–F3",
+  slogan: "Business (Có & Không Teams) • Add-on Copilot / Defender / Agent 365 • Enterprise E1–E7 • Frontline F1–F3 • GitHub Copilot",
 
   // Thông tin pháp nhân đầy đủ theo quy định TMĐT
   legalEntity: {
@@ -50,6 +50,7 @@ const M365_CONFIG = {
     { id: "addon", name: "Add-on (Copilot / Defender / AI)", icon: "fa-solid fa-puzzle-piece" },
     { id: "enterprise", name: "Enterprise (O365 & M365)", icon: "fa-solid fa-building" },
     { id: "frontline", name: "Frontline (F1 / F3)", icon: "fa-solid fa-id-badge" },
+    { id: "github_copilot", name: "GitHub Copilot (Dev AI)", icon: "fa-brands fa-github" },
     { id: "extended", name: "Nhóm mở rộng (Tham khảo)", icon: "fa-solid fa-cubes" }
   ],
 

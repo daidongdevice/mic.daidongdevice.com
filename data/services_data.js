@@ -1,5 +1,5 @@
-// Dữ liệu Bảng giá Microsoft 365 tại Việt Nam — cập nhật 21/12/2026
-// Nguồn: Đối chiếu live Microsoft Việt Nam (sau đợt cập nhật giá thương mại toàn cầu 01/07/2026)
+// Dữ liệu Bảng giá Microsoft 365 & GitHub Copilot tại Việt Nam — cập nhật 21/12/2026
+// Nguồn: Đối chiếu live Microsoft Việt Nam (sau đợt cập nhật giá 01/07/2026) & GitHub.com
 // Lưu ý: Không đăng giá VNĐ cố định; hiển thị giá USD niêm yết tham khảo + "Liên hệ báo giá VNĐ".
 
 const M365_SERVICES = [
@@ -1026,6 +1026,211 @@ const M365_SERVICES = [
       "Quản trị ca làm việc, đào tạo nội bộ & giao tiếp tức thời qua Microsoft Teams",
       "Bảo mật dữ liệu doanh nghiệp trên thiết bị cá nhân hoặc dùng chung",
       "Giá niêm yết tham khảo USD toàn cầu — liên hệ báo giá VNĐ chính xác từ NPP"
+    ]
+  },
+  {
+    "id": "github-copilot-business",
+    "name": "GitHub Copilot Business",
+    "category": "github_copilot",
+    "badge": "Cho đội ngũ Dev",
+    "highlight": true,
+    "usdMonthly": 19,
+    "globalUsdNote": "Giá niêm yết GitHub 21/12/2026: 19,00 USD/user/tháng (kèm 1.900 AI credits/user/tháng)",
+    "priceDisplayUsd": "19,00 USD",
+    "priceUnit": "/người dùng/tháng (Chưa gồm thuế • Có thể gắn Azure Billing)",
+    "vndStatus": "Liên hệ báo giá VNĐ",
+    "description": "Trợ lý AI lập trình cho tổ chức & đội phát triển phần mềm: gợi ý code không giới hạn, quản trị chính sách tập trung và pool AI credits dùng chung.",
+    "specs": [
+      {
+        "label": "Nhóm gói",
+        "val": "GitHub Copilot (Tổ chức)"
+      },
+      {
+        "label": "AI Credits / tháng",
+        "val": "1.900 credits/user (1 credit = 0,01 USD)"
+      },
+      {
+        "label": "Gợi ý code & NES",
+        "val": "Không giới hạn (Code completions)"
+      },
+      {
+        "label": "Kênh thanh toán",
+        "val": "GitHub / Liên kết Azure Billing (xác nhận NPP)"
+      },
+      {
+        "label": "Báo giá VNĐ",
+        "val": "Liên hệ tư vấn & báo giá"
+      }
+    ],
+    "features": [
+      "Gộp pool AI credits cấp tổ chức cho Copilot Chat, CLI, cloud agents & model nâng cao",
+      "Quản trị chính sách tập trung, tắt/bật gợi ý code trùng lặp công khai",
+      "Cam kết bảo vệ mã nguồn doanh nghiệp (không dùng code riêng để train model công cộng)",
+      "Lưu ý: khác với Microsoft 365 Copilot — xác nhận kênh cấp hóa đơn VAT/Azure với NPP VN"
+    ]
+  },
+  {
+    "id": "github-copilot-enterprise",
+    "name": "GitHub Copilot Enterprise",
+    "category": "github_copilot",
+    "badge": "Enterprise Dev AI",
+    "highlight": false,
+    "usdMonthly": 39,
+    "globalUsdNote": "Giá niêm yết GitHub 21/12/2026: 39,00 USD/user/tháng (yêu cầu GitHub Enterprise Cloud)",
+    "priceDisplayUsd": "39,00 USD",
+    "priceUnit": "/người dùng/tháng (Chưa gồm thuế • Kèm 3.900 AI credits/user/tháng)",
+    "vndStatus": "Liên hệ báo giá VNĐ",
+    "description": "Cấp độ cao nhất cho tập đoàn phần mềm: hiểu sâu toàn bộ codebase nội bộ, quản trị AI Agent chi tiết, bảo mật nâng cao và pool 3.900 AI credits/user.",
+    "specs": [
+      {
+        "label": "Nhóm gói",
+        "val": "GitHub Copilot (Enterprise)"
+      },
+      {
+        "label": "Yêu cầu gói nền",
+        "val": "GitHub Enterprise Cloud"
+      },
+      {
+        "label": "AI Credits / tháng",
+        "val": "3.900 credits/user (pool cấp Enterprise)"
+      },
+      {
+        "label": "Ngữ cảnh & Quản trị",
+        "val": "Toàn bộ repo nội bộ, Agent governance"
+      },
+      {
+        "label": "Báo giá VNĐ",
+        "val": "Liên hệ tư vấn & báo giá"
+      }
+    ],
+    "features": [
+      "Hỏi đáp, phân tích kiến trúc & tạo pull request dựa trên tri thức codebase công ty",
+      "Quản trị quyền hạn, chính sách bảo mật & data residency chuẩn doanh nghiệp lớn",
+      "Hỗ trợ tích hợp hóa đơn qua Azure Subscription hoặc hợp đồng Enterprise",
+      "Liên hệ DaiDongShop để kiểm tra phương án thanh toán & chứng từ VNĐ"
+    ]
+  },
+  {
+    "id": "github-copilot-pro",
+    "name": "GitHub Copilot Pro",
+    "category": "github_copilot",
+    "badge": "Cá nhân • Tham khảo",
+    "highlight": false,
+    "usdMonthly": 10,
+    "globalUsdNote": "Giá niêm yết GitHub 21/12/2026 (có gói Copilot Free 0 USD giới hạn)",
+    "priceDisplayUsd": "10,00 USD",
+    "priceUnit": "/tháng (Gói cá nhân tham khảo, chưa gồm thuế)",
+    "vndStatus": "Liên hệ báo giá VNĐ",
+    "description": "Gói tiêu chuẩn cho lập trình viên cá nhân: gợi ý code không giới hạn và định mức GitHub AI Credits tương đương 10 USD/tháng cho Chat & agent.",
+    "specs": [
+      {
+        "label": "Nhóm gói",
+        "val": "GitHub Copilot (Cá nhân)"
+      },
+      {
+        "label": "AI Credits / tháng",
+        "val": "Định mức tương đương 10 USD/tháng"
+      },
+      {
+        "label": "Gợi ý code & NES",
+        "val": "Không giới hạn"
+      },
+      {
+        "label": "Tùy chọn miễn phí",
+        "val": "Copilot Free: 0 USD (giới hạn)"
+      },
+      {
+        "label": "Trạng thái",
+        "val": "Tham khảo (mua trực tiếp GitHub)"
+      }
+    ],
+    "features": [
+      "Hỗ trợ đa trình soạn thảo: VS Code, Visual Studio, JetBrains, Xcode, Neovim",
+      "Truy cập Copilot Chat và nhiều mô hình AI phù hợp cho tác vụ lập trình hằng ngày",
+      "Không có bảng quản trị chính sách tập trung như gói Business/Enterprise",
+      "Doanh nghiệp nên chọn Copilot Business (19 USD) để quản trị & xuất hóa đơn hợp lệ"
+    ]
+  },
+  {
+    "id": "github-copilot-pro-plus",
+    "name": "GitHub Copilot Pro+",
+    "category": "github_copilot",
+    "badge": "Cá nhân nâng cao",
+    "highlight": false,
+    "usdMonthly": 39,
+    "globalUsdNote": "Giá niêm yết GitHub 21/12/2026: 39,00 USD/tháng (định mức AI credits cao hơn)",
+    "priceDisplayUsd": "39,00 USD",
+    "priceUnit": "/tháng (Gói cá nhân nâng cao tham khảo, chưa thuế)",
+    "vndStatus": "Liên hệ báo giá VNĐ",
+    "description": "Dành cho lập trình viên cường độ cao cần chạy nhiều tác vụ agent và truy cập các mô hình suy luận cao cấp với quỹ AI credits lớn hơn.",
+    "specs": [
+      {
+        "label": "Nhóm gói",
+        "val": "GitHub Copilot (Cá nhân nâng cao)"
+      },
+      {
+        "label": "AI Credits / tháng",
+        "val": "Định mức tương đương 39 USD/tháng"
+      },
+      {
+        "label": "Mô hình AI",
+        "val": "Hỗ trợ các mô hình suy luận cao cấp"
+      },
+      {
+        "label": "Gợi ý code & NES",
+        "val": "Không giới hạn"
+      },
+      {
+        "label": "Trạng thái",
+        "val": "Tham khảo (mua trực tiếp GitHub)"
+      }
+    ],
+    "features": [
+      "Phù hợp senior developer thường xuyên dùng Copilot agent, CLI và refactor lớn",
+      "Mở rộng hạn mức tác vụ so với gói Copilot Pro (10 USD/tháng)",
+      "Cơ chế tính theo mức dùng AI credits minh bạch (1 credit = 0,01 USD)",
+      "Gói cá nhân — doanh nghiệp cần quản lý seat nên chọn Business / Enterprise"
+    ]
+  },
+  {
+    "id": "github-copilot-max",
+    "name": "GitHub Copilot Max",
+    "category": "github_copilot",
+    "badge": "Mới 2026 • Cường độ cao",
+    "highlight": false,
+    "usdMonthly": 100,
+    "globalUsdNote": "Giá niêm yết GitHub 21/12/2026: 100,00 USD/tháng (gói cá nhân AI credits cao nhất)",
+    "priceDisplayUsd": "100,00 USD",
+    "priceUnit": "/tháng (Gói cá nhân cường độ cao tham khảo, chưa thuế)",
+    "vndStatus": "Liên hệ báo giá VNĐ",
+    "description": "Gói cá nhân cao nhất của GitHub Copilot năm 2026 dành cho kỹ sư phần mềm vận hành AI Agent liên tục với quỹ AI credits lớn nhất.",
+    "specs": [
+      {
+        "label": "Nhóm gói",
+        "val": "GitHub Copilot (Cá nhân Max)"
+      },
+      {
+        "label": "AI Credits / tháng",
+        "val": "Quỹ AI credits cá nhân lớn nhất"
+      },
+      {
+        "label": "Gợi ý code & NES",
+        "val": "Không giới hạn"
+      },
+      {
+        "label": "Tác vụ hỗ trợ",
+        "val": "Agent workflows, CLI, cloud agents nặng"
+      },
+      {
+        "label": "Trạng thái",
+        "val": "Tham khảo (mua trực tiếp GitHub)"
+      }
+    ],
+    "features": [
+      "Tối ưu cho kỹ sư làm việc toàn thời gian với AI coding agent đa bước",
+      "Giảm tình trạng hết credit giữa tháng khi chạy tác vụ suy luận & review lớn",
+      "Bao gồm toàn bộ quyền lợi của Copilot Pro+ với hạn mức cao vượt trội",
+      "Lưu ý giá niêm yết tham khảo trên GitHub.com (chưa gồm thuế)"
     ]
   },
   {
