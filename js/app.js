@@ -18,13 +18,7 @@ let currentCategory = "all";
 let currentSearch = "";
 
 function formatUsd(amount) {
-  if (amount === null || amount === undefined || isNaN(amount)) {
-    return "Liên hệ báo giá";
-  }
-  return `${amount.toLocaleString("vi-VN", {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2
-  })} USD`;
+  return "Liên hệ báo giá";
 }
 
 function initNavbar() {
@@ -168,7 +162,7 @@ function renderProducts() {
 
   grid.innerHTML = filtered.map(item => {
     const catName = getCategoryName(item.category);
-    const isQuoteOnly = item.usdMonthly === null || item.usdMonthly === undefined;
+    const isQuoteOnly = true;
 
     return `
       <div class="product-card ${item.highlight ? "featured" : ""}" id="card-${item.id}">
@@ -182,10 +176,10 @@ function renderProducts() {
 
         <div class="card-price-box">
           <div class="card-price-row">
-            <span class="card-price ${isQuoteOnly ? "quote-price" : ""}">${item.priceDisplayUsd}</span>
-            <span class="card-vnd-pill">${item.vndStatus || "Liên hệ báo giá VNĐ"}</span>
+            <span class="card-price quote-price">${item.priceDisplayUsd || "Liên hệ báo giá"}</span>
+            <span class="card-vnd-pill">${item.vndStatus || "Tư vấn 1:1"}</span>
           </div>
-          <span class="card-price-unit">${item.priceUnit || ""}</span>
+          <span class="card-price-unit">${item.priceUnit || "Báo giá chi tiết theo số lượng user & nhu cầu thực tế"}</span>
           ${item.globalUsdNote ? `<span class="card-global-note"><i class="fa-solid fa-circle-info"></i> ${item.globalUsdNote}</span>` : ""}
         </div>
 
@@ -228,8 +222,7 @@ function initQuoteBuilder() {
   if (!select || !addonSelect || !seatInput || !presetsContainer) return;
 
   select.innerHTML = M365_SERVICES.map(s => {
-    const usdTag = s.usdMonthly !== null ? `${formatUsd(s.usdMonthly)}/user/tháng` : "Liên hệ báo giá";
-    return `<option value="${s.id}">[${getCategoryName(s.category)}] ${s.name} — ${usdTag}</option>`;
+    return `<option value="${s.id}">[${getCategoryName(s.category)}] ${s.name} — Liên hệ</option>`;
   }).join("");
 
   // Default to popular Business Standard
@@ -288,13 +281,7 @@ function initQuoteBuilder() {
       if (addon && addon.id !== "none") {
         summaryParts.push(`Kèm: ${addon.name}`);
       }
-      if (prod.usdMonthly !== null) {
-        const monthlyTotal = (prod.usdMonthly + (addon ? addon.usdMonthly : 0)) * seats;
-        const annualTotal = monthlyTotal * 12;
-        summaryParts.push(`Tham khảo: ~${formatUsd(annualTotal)}/năm (chưa thuế) — Cần báo giá VNĐ`);
-      } else {
-        summaryParts.push("Nhóm mở rộng — Cần báo giá VNĐ từ nhà phân phối");
-      }
+      summaryParts.push("Giá: Liên hệ báo giá theo số lượng & nhu cầu thực tế");
 
       openOrderModal(prod.id, summaryParts.join(" | "));
     });
@@ -319,16 +306,8 @@ function updateQuoteSummary() {
   const monthlyEl = document.getElementById("calcMonthlyUsd");
   const annualEl = document.getElementById("calcAnnualUsd");
 
-  if (prod.usdMonthly === null || prod.usdMonthly === undefined) {
-    monthlyEl.innerText = "Liên hệ báo giá";
-    annualEl.innerText = "Liên hệ báo giá";
-  } else {
-    const unitUsd = prod.usdMonthly + (addon.usdMonthly || 0);
-    const monthlyUsd = unitUsd * seats;
-    const annualUsd = monthlyUsd * 12;
-    monthlyEl.innerText = `${formatUsd(monthlyUsd)} / tháng`;
-    annualEl.innerText = `${formatUsd(annualUsd)} / năm`;
-  }
+  if (monthlyEl) monthlyEl.innerText = "Liên hệ tư vấn";
+  if (annualEl) annualEl.innerText = "Liên hệ báo giá";
 }
 
 function initFaq() {
@@ -371,7 +350,7 @@ function openOrderModal(productId, customScaleText = "") {
   document.getElementById("modalProdName").value = `${prod.name} (${getCategoryName(prod.category)})`;
   document.getElementById("modalProdScale").value = customScaleText
     ? customScaleText
-    : `Tham khảo: ${prod.priceDisplayUsd} ${prod.usdMonthly !== null ? "/user/tháng" : ""} — Cần báo giá VNĐ`;
+    : "Giá: Liên hệ báo giá theo số lượng user & chu kỳ thanh toán";
 
   document.getElementById("orderModal").classList.add("active");
 }
@@ -380,8 +359,7 @@ function openQuickZalo(productId) {
   const prod = M365_SERVICES.find(s => s.id === productId);
   if (!prod) return;
 
-  const usdRef = prod.usdMonthly !== null ? ` (niêm yết tham khảo ${formatUsd(prod.usdMonthly)}/user/tháng)` : "";
-  const msg = `Chào CÔNG TY TNHH DAIDONG, mình cần tư vấn & nhận báo giá VNĐ tham khảo cho gói ${prod.name}${usdRef} từ trang mic.daidongdevice.com. Nhờ hỗ trợ giúp mình nhé!`;
+  const msg = `Chào CÔNG TY TNHH DAIDONG, mình cần tư vấn & nhận báo giá cho gói ${prod.name} từ trang mic.daidongdevice.com. Nhờ hỗ trợ giúp mình nhé!`;
   window.open(`${M365_CONFIG.zaloUrl}?text=${encodeURIComponent(msg)}`, "_blank");
 }
 
@@ -412,7 +390,7 @@ function submitOrder() {
 • Email / Tên miền: ${email || "Không có"}
 • Gói Microsoft 365: ${prodName}
 • Quy mô / Tham khảo: ${prodScale}
-• Ghi chú thêm: ${note || "Cần tư vấn & kiểm tra báo giá VNĐ từ nhà phân phối"}
+• Ghi chú thêm: ${note || "Cần tư vấn cấu hình & nhận báo giá chi tiết"}
 -------------------------------------
 Gửi từ trang mic.daidongdevice.com, nhờ hỗ trợ tư vấn và kiểm tra báo giá giúp mình!`;
 
