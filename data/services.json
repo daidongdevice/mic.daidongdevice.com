@@ -1230,6 +1230,129 @@
     ]
   },
   {
+    "id": "domain-vn-tenant",
+    "name": "Tên Miền .vn / .com.vn & Tạo Tenant M365",
+    "category": "domain_tenant",
+    "badge": "Cho DN mới thành lập",
+    "highlight": true,
+    "usdMonthly": null,
+    "globalUsdNote": "Liên hệ Zalo / Messenger / Email để kiểm tra tên miền còn trống & báo giá",
+    "priceDisplayUsd": "Liên hệ báo giá",
+    "priceUnit": "Theo đuôi tên miền (.vn / .com.vn / .io.vn) & thời hạn đăng ký",
+    "vndStatus": "Tư vấn 1:1",
+    "description": "Tư vấn chọn tên miền Việt Nam (.vn, .com.vn, .io.vn) đẹp, hỗ trợ đăng ký chính chủ đứng tên doanh nghiệp (eKYC theo quy định VNNIC) và gắn sẵn vào Tenant Microsoft 365 mới.",
+    "specs": [
+      {
+        "label": "Nhóm dịch vụ",
+        "val": "Domain Việt Nam & Tenant M365"
+      },
+      {
+        "label": "Đuôi tên miền",
+        "val": ".vn, .com.vn, .io.vn, .net.vn..."
+      },
+      {
+        "label": "Chủ sở hữu",
+        "val": "Đứng tên chính chủ doanh nghiệp khách"
+      },
+      {
+        "label": "Kèm cấu hình DNS",
+        "val": "TXT, MX, CNAME, SPF, DKIM, DMARC"
+      },
+      {
+        "label": "Giá bán",
+        "val": "Liên hệ báo giá"
+      }
+    ],
+    "features": [
+      "Kiểm tra nhanh tên miền còn trống phù hợp tên thương hiệu & MST doanh nghiệp",
+      "Hướng dẫn hoàn tất hồ sơ bản khai / eKYC chính chủ theo quy định VNNIC",
+      "Tích hợp thẳng tên miền @tencongty.vn vào Microsoft 365 Tenant mới",
+      "Cấu hình chống giả mạo email (SPF, DKIM, DMARC) giúp gửi mail vào hộp thư chính"
+    ]
+  },
+  {
+    "id": "domain-intl-tenant",
+    "name": "Tên Miền Quốc Tế (.com / .net / .org) & Tạo Tenant",
+    "category": "domain_tenant",
+    "badge": "Tên miền quốc tế",
+    "highlight": false,
+    "usdMonthly": null,
+    "globalUsdNote": "Liên hệ Zalo / Messenger / Email để kiểm tra tên miền còn trống & báo giá",
+    "priceDisplayUsd": "Liên hệ báo giá",
+    "priceUnit": "Theo đuôi tên miền quốc tế & thời hạn đăng ký",
+    "vndStatus": "Tư vấn 1:1",
+    "description": "Hỗ trợ kiểm tra, đăng ký tên miền quốc tế (.com, .net, .org, .co...) đứng tên doanh nghiệp và cấu hình DNS đầy đủ để khởi tạo email & Microsoft 365 Tenant mới.",
+    "specs": [
+      {
+        "label": "Nhóm dịch vụ",
+        "val": "Domain Quốc tế & Tenant M365"
+      },
+      {
+        "label": "Đuôi tên miền",
+        "val": ".com, .net, .org, .info, .co..."
+      },
+      {
+        "label": "Chủ sở hữu",
+        "val": "Bàn giao quyền quản trị chính chủ"
+      },
+      {
+        "label": "Kèm cấu hình DNS",
+        "val": "TXT, MX, CNAME, SPF, DKIM, DMARC"
+      },
+      {
+        "label": "Giá bán",
+        "val": "Liên hệ báo giá"
+      }
+    ],
+    "features": [
+      "Phù hợp startup, công ty xuất nhập khẩu, công nghệ cần thương hiệu quốc tế",
+      "Xác thực tên miền ngay trong Microsoft 365 Admin Center, không gián đoạn DNS",
+      "Hỗ trợ trỏ đồng thời website doanh nghiệp (A/CNAME) và email Microsoft 365",
+      "Nhắc lịch gia hạn tên miền định kỳ để tránh gián đoạn email công ty"
+    ]
+  },
+  {
+    "id": "m365-tenant-dns-setup",
+    "name": "Dịch Vụ Khởi Tạo Tenant & Bảo Mật Ban Đầu",
+    "category": "domain_tenant",
+    "badge": "Triển khai trọn gói",
+    "highlight": false,
+    "usdMonthly": null,
+    "globalUsdNote": "Áp dụng cho cả doanh nghiệp mới lẫn doanh nghiệp đã có sẵn tên miền",
+    "priceDisplayUsd": "Liên hệ báo giá",
+    "priceUnit": "Triển khai 1 lần theo số lượng tài khoản & yêu cầu",
+    "vndStatus": "Tư vấn 1:1",
+    "description": "Dịch vụ trọn gói tạo Microsoft 365 Tenant mới (.onmicrosoft.com & tên miền riêng), tạo user, phân quyền, bật MFA/Security defaults và chặn app lạ (OAuth consent).",
+    "specs": [
+      {
+        "label": "Nhóm dịch vụ",
+        "val": "Triển khai Tenant & Bảo mật"
+      },
+      {
+        "label": "Cấu hình Email",
+        "val": "MX, Autodiscover, SPF, DKIM, DMARC"
+      },
+      {
+        "label": "Bảo mật nền",
+        "val": "MFA, Security defaults, Admin Consent"
+      },
+      {
+        "label": "Bàn giao",
+        "val": "Tài khoản Global Admin chính chủ khách"
+      },
+      {
+        "label": "Giá bán",
+        "val": "Liên hệ báo giá"
+      }
+    ],
+    "features": [
+      "Thiết lập chuẩn kiến trúc Tenant sạch ngay từ đầu, tránh lỗi phân quyền & bảo mật",
+      "Bật Security defaults / MFA và khóa tự cấp quyền app lạ (chống consent phishing)",
+      "Tạo tài khoản nhân viên, gán license & hướng dẫn cài đặt Outlook/Teams cơ bản",
+      "Có thể báo giá thêm nếu doanh nghiệp cần chuyển email cũ (migration) từ Gmail/hosting"
+    ]
+  },
+  {
     "id": "m365-extended-security-mgmt",
     "name": "Entra ID • Intune • Purview",
     "category": "extended",

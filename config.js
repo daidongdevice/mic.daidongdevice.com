@@ -10,7 +10,7 @@ const M365_CONFIG = {
   domain: "mic.daidongdevice.com",
   brandTitle: "Danh Mục Giải Pháp Microsoft 365 & GitHub Copilot Cho Doanh Nghiệp",
   brandSubtitle: "CÔNG TY TNHH DAIDONG • MST: 3703044856 • Partner ID (CSP): 7218930",
-  slogan: "Business (Có & Không Teams) • Add-on Copilot / Defender / Agent 365 • Enterprise E1–E7 • Frontline F1–F3 • GitHub Copilot",
+  slogan: "Business (Có & Không Teams) • Copilot / Defender / Agent 365 • Enterprise E1–E7 • Frontline • GitHub Copilot • Domain & Tạo Tenant",
 
   // Thông tin pháp nhân đầy đủ theo quy định TMĐT
   legalEntity: {
@@ -53,6 +53,7 @@ const M365_CONFIG = {
     { id: "enterprise", name: "Enterprise (O365 & M365)", icon: "fa-solid fa-building" },
     { id: "frontline", name: "Frontline (F1 / F3)", icon: "fa-solid fa-id-badge" },
     { id: "github_copilot", name: "GitHub Copilot (Dev AI)", icon: "fa-brands fa-github" },
+    { id: "domain_tenant", name: "Domain & Tạo Tenant", icon: "fa-solid fa-globe" },
     { id: "extended", name: "Nhóm mở rộng", icon: "fa-solid fa-cubes" }
   ],
 
@@ -74,6 +75,9 @@ const M365_CONFIG = {
     { id: "addon-ems-e3", name: "Enterprise Mobility + Security E3 (Liên hệ)", usdMonthly: null },
     { id: "addon-agent-365", name: "Agent 365 (Liên hệ)", usdMonthly: null },
     { id: "addon-copilot-business", name: "Microsoft 365 Copilot Business (Liên hệ)", usdMonthly: null },
-    { id: "addon-copilot-enterprise", name: "Microsoft 365 Copilot Enterprise (Liên hệ)", usdMonthly: null }
+    { id: "addon-copilot-enterprise", name: "Microsoft 365 Copilot Enterprise (Liên hệ)", usdMonthly: null },
+    { id: "addon-domain-vn", name: "Đăng ký tên miền .vn / .com.vn & cấu hình DNS M365 (Liên hệ)", usdMonthly: null },
+    { id: "addon-domain-intl", name: "Đăng ký tên miền quốc tế .com / .net & cấu hình DNS M365 (Liên hệ)", usdMonthly: null },
+    { id: "addon-tenant-setup", name: "Dịch vụ khởi tạo Tenant & bảo mật DNS / MFA ban đầu (Liên hệ)", usdMonthly: null }
   ]
 };
